@@ -3,3 +3,13 @@ Antes de treinar um modelo de Machine Learning, os dados precisam passar
 por uma etapa de limpeza e preparação isso significa remover valores inválidos,
 corrigir erros, tratar dados faltantes e organizar as informações em um formato 
 que o modelo consiga entender.
+O treinamento do modelo é a etapa em que os dados
+preparados são usados para que o algoritmo aprenda
+padrões. Durante esse processo, o modelo ajusta seus
+parâmetros internos para tentar representar o
+comportamento presente nos dados.
+Essa etapa transforma dados em um modelo capaz de fazer
+previsões ou classificações, como identificar padrões, prever
+valores ou reconhecer categorias. O desempenho do modelo
+depende diretamente da qualidade dos dados e das decisões
+tomadas nas etapas anteriores.
