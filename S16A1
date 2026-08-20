@@ -1,0 +1,6 @@
+Limpeza e preparação dos dados
+
+Antes de treinar um modelo de Machine Learning, os dados precisam passar 
+por uma etapa de limpeza e preparação isso significa remover valores inválidos,
+corrigir erros, tratar dados faltantes e organizar as informações em um formato 
+que o modelo consiga entender.
